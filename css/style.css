@@ -1,0 +1,767 @@
+* {
+
+    padding: 0;
+    margin: 0;
+
+}
+
+/* start header home section */
+
+/* start navbar home section */
+
+.navbar {
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 10px 80px;
+    background: transparent;
+
+}
+
+.navbar.scrolled {
+
+    background: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+}
+
+.navbar.scrolled a {
+    color: #8e7754 !important;
+}
+
+.navbar .logo {
+    color: #fff !important;
+    font-size: 30px;
+    font-family: "Alegreya";
+    letter-spacing: 1px;
+}
+
+.navbar.scrolled .logo {
+    color: #8e7754 !important;
+}
+
+.navbar-toggler {
+
+    background-color: #fff;
+
+}
+
+@media only screen and (max-width:991px) {
+
+    .navbar-collapse {
+
+        position: fixed;
+        background-color: #8e7754;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 999;
+
+    }
+
+    .navbar-collapse a {
+
+        color: #333 !important;
+    }
+
+}
+
+.navbar-nav .nav-link {
+
+    font-family: "Alegreya";
+    color: #fff !important;
+    font-size: 19px;
+    margin: 5px;
+
+}
+
+
+/* end navbar home section */
+
+.header-home {
+
+    background-image: url(../img/drew-coffman-1872.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 770px;
+
+}
+
+.header-content {
+
+    color: #fff;
+    margin-top: 220px;
+
+}
+
+.header-content p {
+
+    font-size: 20px;
+
+}
+
+.header-content h1 {
+
+    font-family: "Alegreya";
+    font-size: 70px;
+}
+
+.header-content h5 {
+
+    font-size: 21px;
+    line-height: 2;
+
+}
+
+.header-buttons a {
+
+    text-transform: none;
+    padding: 17px 27px;
+    margin: 5px;
+    font-weight: 600;
+    font-size: 16px;
+
+}
+
+.header-buttons a:nth-of-type(1) {
+
+    background-color: #8e7754;
+    color: #fff;
+}
+
+.header-buttons a:nth-of-type(1):hover {
+
+    background-color: #fff;
+    color: #000;
+
+}
+
+.header-buttons a:nth-of-type(2) {
+
+    padding: 15px 25px;
+
+}
+
+.header-buttons a:nth-of-type(2):hover {
+
+    color: #000;
+
+}
+
+/* end header home section */
+
+/* start about home section */
+
+.about-home img {
+
+    width: 85%;
+
+}
+
+.about-content h3 {
+
+    font-family: "Alegreya";
+    font-size: 35px;
+
+}
+
+.about-content p {
+
+    font-family: "Alegreya";
+    font-size: 17px;
+
+}
+
+.about-content h6 {
+
+    font-family: "Alegreya";
+    font-size: 17px;
+
+}
+
+/* end about home section */
+
+
+/* start location home section */
+
+.location-home {
+
+    background-color: #f8f8f8;
+
+}
+
+.location-content h3 {
+
+    font-family: "Alegreya";
+
+}
+
+.location-content p {
+
+    font-family: "Alegreya";
+    font-size: 17px;
+
+}
+
+.location-img img {
+
+    width: 85%;
+
+}
+
+/* end location home section */
+
+
+/* start gallery home section */
+
+.gallery-home img {
+
+    width: 90%;
+
+}
+
+.gallery-home h5 {
+
+    text-align: center;
+    font-family: "Alegreya";
+    font-size: 25px;
+
+}
+
+.gallery-home p {
+
+    text-align: center;
+    font-family: "Alegreya";
+    font-size: 17px;
+
+}
+
+/* end gallery home section */
+
+
+/* start contact information section */
+
+.info-home {
+
+    background-color: #f8f8f8;
+
+}
+
+.info-home h3 {
+
+    font-family: "Alegreya";
+
+}
+
+.info-home p {
+
+    font-family: "Alegreya";
+    font-size: 17px;
+
+}
+
+.info-home h6 {
+
+    font-family: "Alegreya";
+    font-size: 17px;
+
+}
+
+/* end contact information section */
+
+
+/* start contact section */
+
+.contact {
+
+    background-color: #403d38;
+
+}
+
+.contact h5 {
+
+    color: #fff;
+    font-family: "Alegreya";
+
+}
+
+.contact p {
+
+    color: #969696;
+    font-family: "Alegreya";
+
+}
+
+/* end contact section */
+
+
+/* start footer section */
+
+.footer {
+
+    background-color: #353330;
+    ;
+
+}
+
+.footer-home p {
+
+    color: #969696;
+    font-family: "Alegreya";
+
+}
+
+/* end footer section */
+
+
+/* start header about section */
+
+.header-about {
+
+    background-image: url(../img/صورة\ واتساب\ بتاريخ\ 2025-10-02\ في\ 16.25.42_be018b50.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 270px;
+
+}
+
+.header-text h2 {
+
+    font-size: 55px;
+    color: #fff;
+    font-family: "Alegreya";
+    margin-top: 90px;
+
+}
+
+
+.header-text p {
+
+    font-size: 20px;
+    color: #fff;
+    font-family: "Alegreya";
+
+}
+
+.header-text a {
+
+    color: #ffffffab;
+
+}
+
+/* end header about section */
+
+
+/* start our story section */
+
+.our-story img {
+
+    width: 85%;
+
+}
+
+.our-story-content h3 {
+
+    font-family: "Alegreya";
+    font-size: 35px;
+
+}
+
+.our-story-content p {
+
+    font-family: "Alegreya";
+    font-size: 17px;
+    line-height: 2;
+    letter-spacing: 1px;
+
+}
+
+/* end our story section */
+
+
+/* start advanced section  */
+
+.adv-about {
+    background-color: #f8f8f8;
+}
+
+.adv-about h2 {
+    font-family: "Alegreya";
+}
+
+.adv-about h6 {
+    font-family: "Alegreya";
+}
+
+.adv-about h5 {
+    font-family: "Alegreya";
+}
+
+.adv-about p {
+
+    font-family: "Alegreya";
+    line-height: 2;
+    font-size: 17px;
+
+}
+
+/* end advanced section */
+
+
+/* start counter about section */
+
+.counter-about {
+    background-color: #8e7754;
+}
+
+.counter-about h3 {
+
+    font-family: "Alegreya";
+    color: #fff;
+    font-size: 40px;
+
+}
+
+.counter-about p {
+
+    font-family: "Alegreya";
+    color: #fff;
+    font-size: 20px;
+
+}
+
+/* end counter about section */
+
+
+/* start header contact section */
+
+.header-contact {
+
+    background-image: url(../img/صورة\ واتساب\ بتاريخ\ 2025-10-02\ في\ 16.25.42_be018b50.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 270px;
+
+}
+
+.contact-text h2 {
+
+    font-size: 55px;
+    color: #fff;
+    font-family: "Alegreya";
+    margin-top: 90px;
+
+}
+
+.contact-text a {
+
+    color: #ffffffab;
+
+}
+
+/* end header contact section */
+
+
+/* start form section  */
+
+.form-info h2 {
+
+    font-family: "Alegreya";
+    color: #000;
+
+}
+
+.form-button {
+
+    color: #fff;
+    background-color: #8e7754;
+    font-family: "Alegreya";
+    font-weight: 600;
+    font-size: 17px;
+    border: none;
+    border-radius: 4px;
+
+}
+
+.contact-info h3 {
+    font-family: "Alegreya";
+}
+
+.contact-info p {
+
+    font-family: "Alegreya";
+    font-size: 18px;
+
+}
+
+.contact-info h6 {
+
+    font-family: "Alegreya";
+    font-size: 18px;
+
+}
+
+/* end form section */
+
+
+
+/* start header products section */
+
+.header-products {
+
+    background-image: url(../img/صورة\ واتساب\ بتاريخ\ 2025-10-02\ في\ 16.25.42_be018b50.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 270px;
+
+}
+
+.products-text h2 {
+
+    font-size: 55px;
+    color: #fff;
+    font-family: "Alegreya";
+    margin-top: 90px;
+
+}
+
+.products-text a {
+
+    color: #ffffffab;
+
+}
+
+/* end header products section */
+
+
+/* start api product details */
+
+.product-details img {
+
+    height: 260px;
+
+}
+
+.product-details h4 {
+    font-family: "Alegreya";
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.product-details h5 {
+    font-family: "Alegreya";
+    font-size: 23px;
+}
+
+.product-details h6 {
+    font-family: "Alegreya";
+    font-size: 18px;
+}
+
+
+.product-details p {
+    font-family: "Alegreya";
+    font-size: 19px;
+}
+
+/* end api product details */
+
+
+/* start header shopping section */
+
+.header-shopping {
+
+    background-image: url(../img/صورة\ واتساب\ بتاريخ\ 2025-10-02\ في\ 16.25.42_be018b50.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 270px;
+
+}
+
+.shopping-text h2 {
+
+    font-size: 55px;
+    color: #fff;
+    font-family: "Alegreya";
+    margin-top: 90px;
+
+}
+
+.shopping-text a {
+
+    color: #ffffffab;
+
+}
+
+/* end header shopping section */
+
+
+/* start header cart section */
+
+.header-cart {
+
+    background-image: url(../img/صورة\ واتساب\ بتاريخ\ 2025-10-02\ في\ 16.25.42_be018b50.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 270px;
+
+}
+
+.cart-text h2 {
+
+    font-size: 55px;
+    color: #fff;
+    font-family: "Alegreya";
+    margin-top: 90px;
+
+}
+
+.cart-text a {
+
+    color: #ffffffab;
+
+}
+
+/* end header cart section */
+
+
+/* start cart2 section */
+
+.shopping-cart {
+    padding-bottom: 50px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.shopping-cart.dark {
+    background-color: #f6f6f6;
+}
+
+.shopping-cart .content {
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.075);
+    background-color: white;
+}
+
+.shopping-cart .block-heading {
+    padding-top: 50px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.shopping-cart .block-heading p {
+    text-align: center;
+    max-width: 420px;
+    margin: auto;
+    opacity: 0.7;
+}
+
+.shopping-cart .dark .block-heading p {
+    opacity: 0.8;
+}
+
+.shopping-cart .block-heading h1,
+.shopping-cart .block-heading h2,
+.shopping-cart .block-heading h3 {
+    margin-bottom: 1.2rem;
+    color: #3b99e0;
+}
+
+.shopping-cart .items {
+    margin: auto;
+}
+
+.shopping-cart .items .product {
+    margin-bottom: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.shopping-cart .items .product .info {
+    padding-top: 0px;
+    text-align: center;
+}
+
+.shopping-cart .items .product .info .product-name {
+    font-weight: 600;
+}
+
+.shopping-cart .items .product .info .product-name .product-info {
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.shopping-cart .items .product .info .product-name .product-info .value {
+    font-weight: 400;
+}
+
+.shopping-cart .items .product .info .quantity .quantity-input {
+    margin: auto;
+    width: 80px;
+}
+
+.shopping-cart .items .product .info .price {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.shopping-cart .summary {
+    border-top: 2px solid #5ea4f3;
+    background-color: #f7fbff;
+    height: 100%;
+    padding: 30px;
+}
+
+.shopping-cart .summary h3 {
+    text-align: center;
+    font-size: 1.3em;
+    font-weight: 600;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.shopping-cart .summary .summary-item:not(:last-of-type) {
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.shopping-cart .summary .text {
+    font-size: 1em;
+    font-weight: 600;
+}
+
+.shopping-cart .summary .price {
+    font-size: 1em;
+    float: right;
+}
+
+.shopping-cart .summary button {
+    margin-top: 20px;
+}
+
+@media (min-width: 768px) {
+    .shopping-cart .items .product .info {
+        padding-top: 25px;
+        text-align: left;
+    }
+
+    .shopping-cart .items .product .info .price {
+        font-weight: bold;
+        font-size: 22px;
+        top: 17px;
+    }
+
+    .shopping-cart .items .product .info .quantity {
+        text-align: center;
+    }
+
+    .shopping-cart .items .product .info .quantity .quantity-input {
+        padding: 4px 10px;
+        text-align: center;
+    }
+}
+
+/* end cart2 section */

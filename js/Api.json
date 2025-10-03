@@ -1,0 +1,184 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Baguette",
+            "category": "Bread",
+            "price": 20.0,
+            "currency": "EGP",
+            "description": "Crispy French-style baguette baked fresh daily.",
+            "image": "https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg"
+        },
+        {
+            "id": 2,
+            "name": "Sourdough Loaf",
+            "category": "Bread",
+            "price": 35.0,
+            "currency": "EGP",
+            "description": "Traditional sourdough bread with a chewy texture.",
+            "image": "https://images.pexels.com/photos/209206/pexels-photo-209206.jpeg"
+        },
+        {
+            "id": 3,
+            "name": "Whole Wheat Bread",
+            "category": "Bread",
+            "price": 28.0,
+            "currency": "EGP",
+            "description": "Healthy whole wheat bread made with natural grains.",
+            "image": "https://images.pexels.com/photos/2434/bread-food-healthy-breakfast.jpg"
+        },
+        {
+            "id": 4,
+            "name": "Butter Croissant",
+            "category": "Pastries",
+            "price": 25.0,
+            "currency": "EGP",
+            "description": "Flaky, buttery croissant perfect for breakfast.",
+            "image": "https://images.pexels.com/photos/566566/pexels-photo-566566.jpeg"
+        },
+        {
+            "id": 5,
+            "name": "Chocolate Muffin",
+            "category": "Pastries",
+            "price": 18.0,
+            "currency": "EGP",
+            "description": "Rich chocolate muffin topped with choco chips.",
+            "image": "https://images.pexels.com/photos/4109996/pexels-photo-4109996.jpeg"
+        },
+        {
+            "id": 6,
+            "name": "cookies",
+            "category": "Biscuits",
+            "price": 15.0,
+            "currency": "EGP",
+            "description": "Chocolate chip cookie with a crispy edge and a soft chewy center",
+            "image": "https://images.pexels.com/photos/890577/pexels-photo-890577.jpeg"
+        },
+        {
+            "id": 7,
+            "name": "Cheesecake",
+            "category": "Cakes",
+            "price": 170.0,
+            "currency": "EGP",
+            "description": "Creamy cheesecake with a buttery biscuit base.",
+            "image": "https://images.pexels.com/photos/3026805/pexels-photo-3026805.jpeg"
+        },
+        {
+            "id": 8,
+            "name": "Red Velvet Cake",
+            "category": "Cakes",
+            "price": 150.0,
+            "currency": "EGP",
+            "description": "Moist red velvet cake with cream cheese frosting.",
+            "image": "https://images.pexels.com/photos/227432/pexels-photo-227432.jpeg"
+        },
+        {
+            "id": 9,
+            "name": "Black Forest Cake",
+            "category": "Cakes",
+            "price": 160.0,
+            "currency": "EGP",
+            "description": "Classic chocolate cake layered with cream and cherries.",
+            "image": "https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg"
+        },
+        {
+            "id": 10,
+            "name": "Birthday Cake",
+            "category": "Cakes",
+            "price": 200.0,
+            "currency": "EGP",
+            "description": "Customizable birthday cake with frosting and decorations.",
+            "image": "https://images.pexels.com/photos/587741/pexels-photo-587741.jpeg"
+        },
+        {
+            "id": 11,
+            "name": "Chocolate Chip Cookies",
+            "category": "Cookies",
+            "price": 30.0,
+            "currency": "EGP",
+            "description": "Box of 6 chewy cookies with chocolate chips.",
+            "image": "https://images.pexels.com/photos/230325/pexels-photo-230325.jpeg"
+        },
+        {
+            "id": 12,
+            "name": "Oatmeal Raisin Cookies",
+            "category": "Cookies",
+            "price": 28.0,
+            "currency": "EGP",
+            "description": "Box of 6 cookies with oats and raisins.",
+            "image": "https://images.pexels.com/photos/4109998/pexels-photo-4109998.jpeg"
+        },
+        {
+            "id": 13,
+            "name": "Macarons",
+            "category": "Cookies",
+            "price": 50.0,
+            "currency": "EGP",
+            "description": "Colorful French macarons with assorted flavors.",
+            "image": "https://images.pexels.com/photos/1028714/pexels-photo-1028714.jpeg"
+        },
+        {
+            "id": 14,
+            "name": "Espresso",
+            "category": "Drinks",
+            "price": 25.0,
+            "currency": "EGP",
+            "description": "Strong shot of espresso coffee.",
+            "image": "https://images.pexels.com/photos/34085/pexels-photo.jpg"
+        },
+        {
+            "id": 15,
+            "name": "Cappuccino",
+            "category": "Drinks",
+            "price": 40.0,
+            "currency": "EGP",
+            "description": "Hot cappuccino with foamy milk and espresso.",
+            "image": "https://images.pexels.com/photos/324028/pexels-photo-324028.jpeg"
+        },
+        {
+            "id": 16,
+            "name": "Latte",
+            "category": "Drinks",
+            "price": 38.0,
+            "currency": "EGP",
+            "description": "Smooth latte with steamed milk.",
+            "image": "https://images.pexels.com/photos/2396220/pexels-photo-2396220.jpeg"
+        },
+        {
+            "id": 17,
+            "name": "Hot Chocolate",
+            "category": "Drinks",
+            "price": 35.0,
+            "currency": "EGP",
+            "description": "Creamy hot chocolate topped with marshmallows.",
+            "image": "https://images.pexels.com/photos/4109997/pexels-photo-4109997.jpeg"
+        },
+        {
+            "id": 18,
+            "name": "Iced Coffee",
+            "category": "Drinks",
+            "price": 32.0,
+            "currency": "EGP",
+            "description": "Chilled iced coffee served with ice cubes.",
+            "image": "https://images.pexels.com/photos/2396220/pexels-photo-2396220.jpeg"
+        },
+        {
+            "id": 19,
+            "name": "Strawberry Milkshake",
+            "category": "Drinks",
+            "price": 45.0,
+            "currency": "EGP",
+            "description": "Fresh strawberry milkshake with whipped cream.",
+            "image": "https://images.pexels.com/photos/414555/pexels-photo-414555.jpeg"
+        },
+        {
+            "id": 20,
+            "name": "Lemonade",
+            "category": "Drinks",
+            "price": 30.0,
+            "currency": "EGP",
+            "description": "Refreshing homemade lemonade.",
+            "image": "https://images.pexels.com/photos/96974/pexels-photo-96974.jpeg"
+        }
+    ]
+}
